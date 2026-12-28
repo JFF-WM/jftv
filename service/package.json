@@ -1,0 +1,6 @@
+{
+  "name": "app.jftv.service",
+  "version": "0.1.0",
+  "description": "The link between jftv and jfremote",
+  "main": "index.js"
+}

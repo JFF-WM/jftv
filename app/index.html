@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1920">
+<title>jftv</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-tab="games">
+<main id="home">
+  <canvas id="backdrop" width="240" height="135"></canvas>
+  <div id="shade"></div>
+  <div id="heroart"></div>
+  <header>
+    <img id="mark" src="icon.png" alt="">
+    <nav id="tabs" data-enter></nav>
+    <span id="padcount" hidden></span>
+    <button id="search" class="round" data-f aria-label="Search"></button>
+    <button id="gear" class="round" data-f aria-label="Settings"></button>
+    <time id="clock"></time>
+  </header>
+  <div id="hero">
+    <h1 id="herotitle"></h1>
+    <p id="heroabout"></p>
+    <span id="heroaction"></span>
+  </div>
+  <div id="content" data-scroll="y"></div>
+</main>
+
+<section id="screen">
+  <video id="video" hidden></video>
+  <canvas id="canvas" hidden></canvas>
+  <div id="status"><div id="statusart"></div><p id="statustext"></p><span class="spinner"></span></div>
+  <div id="stats" hidden></div>
+</section>
+
+<section id="panel" class="layer">
+  <div id="panelbox">
+    <h2 id="paneltitle"></h2>
+    <p id="panelnote"></p>
+    <div id="panelchoices"></div>
+  </div>
+</section>
+
+<section id="options" class="layer"></section>
+<section id="network" class="layer page">
+  <div id="netbox">
+    <h1>Network test</h1>
+    <canvas id="netgraph" width="1760" height="300"></canvas>
+    <p id="netlegend"><i class="ping"></i>ping<i class="jff"></i>jff ping<i class="lost"></i>no answer<span id="netscale"></span></p>
+    <div id="netlower">
+      <div id="netnumbers">
+        <table id="nettable"></table>
+        <p id="nettotals"></p>
+        <p id="neterror" class="error"></p>
+      </div>
+      <div id="netcard">
+        <small>Speed</small>
+        <p><b id="netspeed"></b> Mbit/s</p>
+        <small id="netspeednote"></small>
+      </div>
+    </div>
+    <p class="small">Both slow: the network, or jfremote. Only jff ping slow: jff. The last row says how much of it is between jfremote and jff.</p>
+    <div id="netbuttons" class="answers"></div>
+  </div>
+</section>
+<section id="setup" class="layer page"></section>
+<section id="blocked" class="layer page"></section>
+
+<section id="keyboard" class="layer">
+  <div id="kbbox">
+    <h2 id="kbtitle"></h2>
+    <div id="kbvalue"></div>
+    <div id="kbrows"></div>
+  </div>
+</section>
+
+<div id="toast"></div>
+
+<script src="js/icons.js"></script>
+<script src="js/dom.js"></script>
+<script src="js/focus.js"></script>
+<script src="js/pc.js"></script>
+<script src="js/theme.js"></script>
+<script src="js/codecs.js"></script>
+<script src="js/mp4.js"></script>
+<script src="js/picture.js"></script>
+<script src="js/speaker.js"></script>
+<script src="js/pads.js"></script>
+<script src="js/keyboard.js"></script>
+<script src="js/stream.js"></script>
+<script src="js/home.js"></script>
+<script src="js/setup.js"></script>
+<script src="js/network.js"></script>
+<script src="js/options.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

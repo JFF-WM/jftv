@@ -1,0 +1,5 @@
+{
+  "id": "app.jftv.service",
+  "description": "The link between jftv and jfremote",
+  "services": [{ "name": "app.jftv.service", "description": "The link between jftv and jfremote" }]
+}
